@@ -1,0 +1,230 @@
+{
+  "generatedAt": "2025-12-05T11:22:48.736Z",
+  "menu": [
+    {
+      "name": "Fruit",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Sweet Dalia",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Muesli",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Kulcha",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Matar",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Hot, Cold Milk (D)",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Tea /Coffee (D)",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Bread/Butter/Jam",
+      "category": "BREAKFAST",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Masala Chach",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Green Salad",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Soya Chaap",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Dal Makhani",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Sambhar",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Plain Rice",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Chapati & Papad",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Pineapple Halwa (D)",
+      "category": "LUNCH",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "French Fries",
+      "category": "SNACKS",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Tomato Ketchup",
+      "category": "SNACKS",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Tea /Cold Coffee (D)",
+      "category": "SNACKS",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Green Salad",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Mix Vegetable",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Rasam",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Lobia Masala",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Plain Rice",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    },
+    {
+      "name": "Chapati",
+      "category": "DINNER",
+      "date": "2025-12-05",
+      "rating": 4
+    }
+  ],
+  "events": [
+    {
+      "id": "db6f4cbd-959a-4022-a2fd-2ba92ff19e57",
+      "title": "Music Night",
+      "description": "Live performance by the college band.",
+      "location": "Open Air Theatre",
+      "startTime": "2025-12-05T12:30:00.000Z",
+      "endTime": null,
+      "category": "Social",
+      "imageUrl": null,
+      "organizer": "Music Club",
+      "createdAt": "2025-12-04T21:46:59.712Z",
+      "updatedAt": "2025-12-04T21:46:59.712Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "83085d2f-c476-43a0-881e-02fb8e97580a",
+      "name": "Weekend Trekkers",
+      "description": "Exploring nearby hills.",
+      "category": "Social",
+      "imageUrl": null,
+      "isOfficial": false,
+      "createdAt": "2025-12-04T21:46:59.714Z",
+      "updatedAt": "2025-12-04T21:46:59.714Z"
+    },
+    {
+      "id": "dc215e0f-2f77-4952-92e6-d3c88710db8b",
+      "name": "Coding Club",
+      "description": "For all the code wizards!",
+      "category": "Academic",
+      "imageUrl": null,
+      "isOfficial": true,
+      "createdAt": "2025-12-04T21:46:59.713Z",
+      "updatedAt": "2025-12-04T21:46:59.713Z"
+    },
+    {
+      "id": "8a313a7c-94bb-4843-b97a-10f5c9b41f4b",
+      "name": "Photography Society",
+      "description": "Capture the moments.",
+      "category": "Arts",
+      "imageUrl": null,
+      "isOfficial": true,
+      "createdAt": "2025-12-04T21:46:59.713Z",
+      "updatedAt": "2025-12-04T21:46:59.713Z"
+    }
+  ],
+  "posts": {
+    "recent": [
+      {
+        "id": "88fc3b92-7f6c-43ef-91d6-a069de01fcfc",
+        "content": "Anyone up for a hackathon this weekend?",
+        "author": "Priya Sharma",
+        "likes": 2,
+        "createdAt": "2025-12-04T21:46:59.715Z"
+      }
+    ],
+    "trending": [
+      {
+        "id": "88fc3b92-7f6c-43ef-91d6-a069de01fcfc",
+        "content": "Anyone up for a hackathon this weekend?",
+        "author": "Priya Sharma",
+        "likes": 2
+      }
+    ]
+  },
+  "users": [
+    {
+      "id": "d67bf353-11e8-4901-97a5-a717d7b756bb",
+      "name": "Priya Sharma",
+      "course": "Computer Science",
+      "year": "3rd Year",
+      "interests": "[\"Coding\",\"Photography\",\"Music\"]"
+    }
+  ]
+}
